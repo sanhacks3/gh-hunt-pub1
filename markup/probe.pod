@@ -1,0 +1,13 @@
+=head1 NAME
+
+PODMARK_1
+
+=begin html
+
+<b>podhtml</b>
+
+=end html
+
+=include /etc/hostname
+
+=cut
