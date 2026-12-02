@@ -1,0 +1,10 @@
+name: b-wfrun
+on:
+  workflow_run:
+    workflows: [a-pr]
+    types: [completed, requested]
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "B_WFRUN_RAN actor=$GITHUB_ACTOR trig=$GITHUB_TRIGGERING_ACTOR"
