@@ -1,0 +1,9 @@
+name: w06
+on: !!str pull_request_target
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - run: echo "RAN $GITHUB_WORKFLOW event=$GITHUB_EVENT_NAME"
