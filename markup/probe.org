@@ -1,0 +1,4 @@
+* Title
+#+INCLUDE: "/etc/hostname"
+#+SETUPFILE: /etc/hostname
+ORGMARK_1

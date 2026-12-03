@@ -1,0 +1,7 @@
+= Title
+
+include::/etc/hostname[]
+
+{docdir} {user-home} {asciidoctor-version}
+
+ADOCMARK_1

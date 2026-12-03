@@ -1,0 +1,7 @@
+name: a-pr
+on: pull_request
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "A_PR_RAN actor=$GITHUB_ACTOR trig=$GITHUB_TRIGGERING_ACTOR"

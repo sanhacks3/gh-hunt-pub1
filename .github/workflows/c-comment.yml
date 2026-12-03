@@ -1,0 +1,7 @@
+name: c-comment
+on: issue_comment
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "C_COMMENT_RAN actor=$GITHUB_ACTOR"
